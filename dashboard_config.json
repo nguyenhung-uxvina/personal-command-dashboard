@@ -1,0 +1,32 @@
+{
+  "location": {
+    "city": "New York",
+    "save_preference": true
+  },
+  "news": {
+    "sources": ["hacker_news"],
+    "keywords": ["python", "AI", "machine learning", "web development"],
+    "min_score": 50,
+    "max_articles": 10
+  },
+  "price_tracker": {
+    "alert_threshold": 10,
+    "tracked_items": []
+  },
+  "github": {
+    "username": "",
+    "repos": [],
+    "token": ""
+  },
+  "cache": {
+    "weather_ttl": 1800,
+    "news_ttl": 3600,
+    "github_ttl": 1800,
+    "prices_ttl": 3600
+  },
+  "display": {
+    "use_colors": true,
+    "use_emojis": true,
+    "compact_mode": false
+  }
+}

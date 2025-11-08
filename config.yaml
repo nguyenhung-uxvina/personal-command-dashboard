@@ -1,0 +1,64 @@
+# Personal Command Center Configuration
+
+# Location Settings
+location: "Haiphong, Vietnam"
+
+# News Preferences
+news_keywords:
+  - "AI"
+  - "python"
+  - "tech"
+  - "machine learning"
+  - "web development"
+
+news_min_score: 100
+news_max_articles: 10
+
+# Price Tracker Settings
+price_alert_threshold: 10  # Alert if price drops more than 10%
+
+# GitHub Settings
+github:
+  username: "nguyenhung-uxvina"  # Add your GitHub username
+  token: ""     # Optional: Personal access token for higher rate limits
+
+# Reddit Settings
+reddit:
+  subreddits:
+    - programming
+    - python
+    - MachineLearning
+  posts_per_sub: 3
+  min_score: 50  # Minimum upvotes
+
+# Cryptocurrency Settings
+crypto:
+  coins:
+    - bitcoin
+    - ethereum
+    - solana
+  # CoinGecko IDs: bitcoin, ethereum, solana, cardano, polkadot, etc.
+
+# Stock Market Settings
+stocks:
+  indices:
+    - "^GSPC"     # S&P 500
+    - "^IXIC"     # NASDAQ
+    - "^VNI"      # VN-Index
+  # Yahoo Finance symbols
+
+# Cache Duration (in seconds)
+cache_duration:
+  weather: 3600   # 1 hour
+  news: 1800      # 30 minutes
+  prices: 7200    # 2 hours
+  github: 1800    # 1 hour
+  reddit: 1800    # 30 minutes
+  crypto: 300     # 5 minutes (fast-moving)
+  stocks: 900     # 15 minutes
+
+# Display Settings
+display:
+  use_colors: true
+  use_emojis: true
+  compact_mode: false

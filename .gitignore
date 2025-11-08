@@ -1,0 +1,46 @@
+# Cache and temporary files
+cache.json
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python egg files
+*.egg-info/
+dist/
+build/
+
+# Log files
+*.log
+
+# Database files (if not tracking product data)
+*.db
+*.sqlite
+
+# Sensitive data
+.env
+credentials.json
+secrets.json
+
+# Temporary test files
+test_*.py
+temp/
+tmp/
